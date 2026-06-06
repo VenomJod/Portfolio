@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal Rao | Cybersecurity Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            background:#0f172a;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        /* Background Glow */
+
+        .glow1{
+            position:absolute;
+            width:400px;
+            height:400px;
+            background:#00d4ff;
+            filter:blur(180px);
+            opacity:.25;
+            top:-100px;
+            left:-100px;
+        }
+
+        .glow2{
+            position:absolute;
+            width:400px;
+            height:400px;
+            background:#7c3aed;
+            filter:blur(180px);
+            opacity:.25;
+            bottom:-100px;
+            right:-100px;
+        }
+
+        /* Navbar */
+
+        nav{
+            position:fixed;
+            width:100%;
+            top:0;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 8%;
+            backdrop-filter:blur(10px);
+            background:rgba(15,23,42,0.7);
+            z-index:1000;
+        }
+
+        .logo{
+            font-size:1.8rem;
+            font-weight:700;
+            color:#38bdf8;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        /* Hero */
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            padding:0 20px;
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content{
+            max-width:800px;
+        }
+
+        .hero-content h1{
+            font-size:4rem;
+            margin-bottom:10px;
+        }
+
+        .hero-content span{
+            color:#38bdf8;
+        }
+
+        .hero-content h2{
+            font-size:1.5rem;
+            color:#cbd5e1;
+            font-weight:400;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            color:#94a3b8;
+            line-height:1.8;
+            margin-bottom:35px;
+        }
+
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .btn{
+            padding:12px 28px;
+            text-decoration:none;
+            border-radius:50px;
+            font-weight:600;
+            transition:.3s;
+        }
+
+        .primary{
+            background:#38bdf8;
+            color:black;
+        }
+
+        .primary:hover{
+            transform:translateY(-4px);
+        }
+
+        .secondary{
+            border:2px solid #38bdf8;
+            color:#38bdf8;
+        }
+
+        .secondary:hover{
+            background:#38bdf8;
+            color:black;
+        }
+
+        /* Footer */
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#94a3b8;
+            position:relative;
+            z-index:2;
+        }
+
+        @media(max-width:768px){
+
+            .hero-content h1{
+                font-size:2.8rem;
+            }
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav ul{
+                gap:15px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<nav>
+
+    <div class="logo">PR</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Hi, I'm <span>Prajwal Rao</span></h1>
+
+        <h2>Cybersecurity Student • Ethical Hacking Enthusiast</h2>
+
+        <p>
+            Passionate about cybersecurity, network security,
+            penetration testing, malware analysis, and web
+            application security. Building practical skills
+            through hands-on projects and continuous learning.
+        </p>
+
+        <div class="buttons">
+            <a href="projects.html" class="btn primary">
+                View Projects
+            </a>
+
+            <a href="contact.html" class="btn secondary">
+                Contact Me
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Prajwal Rao | Cybersecurity Portfolio
+</footer>
+
+</body>
+</html>

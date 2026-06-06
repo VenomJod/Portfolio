@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Prajwal Rao</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            min-height:100vh;
+            overflow-x:hidden;
+        }
+
+        /* Background Glow */
+
+        .glow1{
+            position:fixed;
+            width:400px;
+            height:400px;
+            background:#00d4ff;
+            filter:blur(180px);
+            opacity:.20;
+            top:-100px;
+            left:-100px;
+            z-index:-1;
+        }
+
+        .glow2{
+            position:fixed;
+            width:400px;
+            height:400px;
+            background:#7c3aed;
+            filter:blur(180px);
+            opacity:.20;
+            bottom:-100px;
+            right:-100px;
+            z-index:-1;
+        }
+
+        /* Navbar */
+
+        nav{
+            position:fixed;
+            width:100%;
+            top:0;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 8%;
+            background:rgba(15,23,42,0.7);
+            backdrop-filter:blur(10px);
+            z-index:1000;
+        }
+
+        .logo{
+            font-size:1.8rem;
+            font-weight:700;
+            color:#38bdf8;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            transition:.3s;
+        }
+
+        nav a:hover,
+        .active{
+            color:#38bdf8;
+        }
+
+        /* Main */
+
+        .container{
+            max-width:1200px;
+            margin:auto;
+            padding:140px 8% 80px;
+        }
+
+        .page-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .page-title h1{
+            font-size:3rem;
+            color:#38bdf8;
+        }
+
+        .page-title p{
+            color:#94a3b8;
+            margin-top:10px;
+        }
+
+        /* About Card */
+
+        .card{
+            background:rgba(255,255,255,0.05);
+            backdrop-filter:blur(12px);
+            border:1px solid rgba(255,255,255,0.08);
+            border-radius:20px;
+            padding:40px;
+            margin-bottom:30px;
+        }
+
+        .card h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+        }
+
+        .card p{
+            color:#cbd5e1;
+            line-height:1.9;
+        }
+
+        /* Education & Interests */
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:25px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:12px;
+            color:#cbd5e1;
+        }
+
+        /* Footer */
+
+        footer{
+            text-align:center;
+            padding:25px;
+            color:#94a3b8;
+        }
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav ul{
+                gap:15px;
+            }
+
+            .page-title h1{
+                font-size:2.2rem;
+            }
+
+            .card{
+                padding:25px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<nav>
+    <div class="logo">PR</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <div class="page-title">
+        <h1>About Me</h1>
+        <p>Get to know me better</p>
+    </div>
+
+    <div class="card">
+        <h2>Who Am I?</h2>
+
+        <p>
+            Hello! I'm Prajwal Rao, a B.Tech Cybersecurity student
+            passionate about protecting systems, networks, and
+            applications from cyber threats.
+        </p>
+
+        <br>
+
+        <p>
+            My interests include ethical hacking, penetration testing,
+            web application security, malware analysis, network security,
+            and digital forensics. I enjoy exploring new technologies,
+            solving security challenges, and continuously improving my
+            technical skills through practical projects and labs.
+        </p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>Education</h2>
+
+            <ul>
+                <li>B.Tech in Cybersecurity</li>
+                <li>Currently pursuing undergraduate studies</li>
+                <li>Focused on cybersecurity and information security</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Areas of Interest</h2>
+
+            <ul>
+                <li>Web Application Security</li>
+                <li>Network Security</li>
+                <li>Ethical Hacking</li>
+                <li>Penetration Testing</li>
+                <li>Malware Analysis</li>
+                <li>Threat Detection</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="card">
+        <h2>Technologies & Tools</h2>
+
+        <p>
+            Python, Linux, Wireshark, Burp Suite, Nmap, Metasploit,
+            Kali Linux, Microsoft 365 Security, Network Monitoring Tools,
+            Vulnerability Assessment Tools, and various cybersecurity
+            learning platforms.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Prajwal Rao | Cybersecurity Portfolio
+</footer>
+
+</body>
+</html>
